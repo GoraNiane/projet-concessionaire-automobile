@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "RAV4",
+    "year": 2021,
+    "mileage": 48000,
+    "transmission": "Automatique",
+    "price": 12900000,
+    "verified": true,
+    "gradientFrom": "#EDE8DC",
+    "gradientTo": "#DCD4C1",
+    "strokeColor": "#4A3F2E"
+  },
+  {
+    "id": 2,
+    "brand": "Mercedes-Benz",
+    "model": "GLC 300",
+    "year": 2022,
+    "mileage": 29000,
+    "transmission": "Automatique",
+    "price": 21500000,
+    "verified": true,
+    "gradientFrom": "#E3E7ED",
+    "gradientTo": "#C9D0DC",
+    "strokeColor": "#2E3B4E"
+  },
+  {
+    "id": 3,
+    "brand": "Ford",
+    "model": "Ranger Wildtrak",
+    "year": 2023,
+    "mileage": 15000,
+    "transmission": "Automatique",
+    "price": 16800000,
+    "verified": true,
+    "gradientFrom": "#F0E2D3",
+    "gradientTo": "#E3C4A3",
+    "strokeColor": "#6B4423"
+  },
+  {
+    "id": 4,
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2024,
+    "mileage": 3800,
+    "transmission": "Automatique",
+    "price": 12200000,
+    "verified": true,
+    "gradientFrom": "#DCE6EA",
+    "gradientTo": "#B9CCD4",
+    "strokeColor": "#284451"
+  }
+]
